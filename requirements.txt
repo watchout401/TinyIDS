@@ -1,0 +1,14 @@
+# Versions of the Google Colab runtime used to (re)run the experiments (Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+tensorflow==2.21.0
+shap==0.54.1
+scipy==1.16.3
+pyarrow==23.0.1
+matplotlib
+kagglehub==1.0.3
+# only for the TensorFlow Lite Micro arena measurement in src/e5_shap_memory.py
+tflite-micro
