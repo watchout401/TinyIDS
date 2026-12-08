@@ -1,0 +1,61 @@
+model,feature,imp,n_seeds
+FP32,AVG,0.03509,5
+FP32,Covariance,0.0291,5
+FP32,Duration,0.01798,5
+FP32,Header_Length,0.07962,5
+FP32,Magnitue,0.05326,5
+FP32,Max,0.03292,5
+FP32,Min,0.02925,5
+FP32,Number,0.05286,5
+FP32,Protocol Type,0.16065,5
+FP32,Radius,0.0316,5
+FP32,Rate,0.02667,5
+FP32,Srate,0.02655,5
+FP32,Std,0.02577,5
+FP32,Tot size,0.04647,5
+FP32,Tot sum,0.04186,5
+FP32,Variance,0.03843,5
+FP32,Weight,0.06652,5
+FP32,flow_duration,0.05983,5
+FP32,rst_count,0.06553,5
+FP32,urg_count,0.08003,5
+INT8,AVG,0.03447,5
+INT8,Covariance,0.02976,5
+INT8,Duration,0.01857,5
+INT8,Header_Length,0.08055,5
+INT8,Magnitue,0.05298,5
+INT8,Max,0.0325,5
+INT8,Min,0.02979,5
+INT8,Number,0.05299,5
+INT8,Protocol Type,0.16201,5
+INT8,Radius,0.0315,5
+INT8,Rate,0.02695,5
+INT8,Srate,0.02648,5
+INT8,Std,0.02585,5
+INT8,Tot size,0.04626,5
+INT8,Tot sum,0.04246,5
+INT8,Variance,0.03801,5
+INT8,Weight,0.06646,5
+INT8,flow_duration,0.05734,5
+INT8,rst_count,0.06489,5
+INT8,urg_count,0.08018,5
+XGBoost,AVG,0.01766,5
+XGBoost,Covariance,0.01383,5
+XGBoost,Duration,0.0188,5
+XGBoost,Header_Length,0.11193,5
+XGBoost,Magnitue,0.05861,5
+XGBoost,Max,0.04097,5
+XGBoost,Min,0.05073,5
+XGBoost,Number,0.08032,5
+XGBoost,Protocol Type,0.1726,5
+XGBoost,Radius,0.00744,5
+XGBoost,Rate,0.00816,5
+XGBoost,Srate,0.03158,5
+XGBoost,Std,0.01185,5
+XGBoost,Tot size,0.04367,5
+XGBoost,Tot sum,0.048,5
+XGBoost,Variance,0.03247,5
+XGBoost,Weight,0.02901,5
+XGBoost,flow_duration,0.06409,5
+XGBoost,rst_count,0.07134,5
+XGBoost,urg_count,0.08694,5
