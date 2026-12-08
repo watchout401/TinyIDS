@@ -1,0 +1,10 @@
+,mean,std
+model_bytes,9000.0,0.0
+model_only_ms,0.00346,2e-05
+model_only_p95_ms,0.00694,0.00151
+e2e_ms,0.01472,3e-05
+e2e_p95_ms,0.02462,0.00744
+e2e_throughput_per_s,56716.4,4504.75427
+interpreter_maxrss_increase_kb,0.0,0.0
+preprocessing_ms,0.01126,4e-05
+tflm_arena_bytes,3031.0,0.0

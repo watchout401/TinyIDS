@@ -1,0 +1,19 @@
+split,model,n,accuracy,macro_f1
+filewise,MLP-INT8,5,85.15 ± 0.68,60.56 ± 0.36
+filewise,RandomForest,5,87.22 ± 0.16,64.69 ± 0.26
+filewise,XGBoost,5,87.68 ± 0.14,65.24 ± 0.51
+random,MLP-INT8,5,86.11 ± 1.04,60.64 ± 0.68
+random,RandomForest,5,87.19 ± 0.17,63.90 ± 0.41
+random,XGBoost,5,87.66 ± 0.21,64.75 ± 0.79
+random_noNWV,MLP-INT8,5,85.78 ± 1.10,58.87 ± 0.63
+random_noNWV,RandomForest,5,87.21 ± 0.23,64.24 ± 0.42
+random_noNWV,XGBoost,5,87.07 ± 0.16,64.33 ± 0.76
+timeblock,MLP-INT8,5,22.40 ± 5.43,30.91 ± 2.59
+timeblock,RandomForest,5,29.14 ± 0.85,43.69 ± 0.27
+timeblock,XGBoost,5,27.65 ± 1.02,43.20 ± 0.94
+timeblock34,MLP-INT8,5,84.73 ± 1.84,58.14 ± 0.83
+timeblock34,RandomForest,5,87.57 ± 0.13,62.74 ± 0.19
+timeblock34,XGBoost,5,87.91 ± 0.09,62.80 ± 0.35
+timeblock34_noNWV,MLP-INT8,5,83.77 ± 0.86,56.82 ± 0.55
+timeblock34_noNWV,RandomForest,5,85.64 ± 0.42,62.52 ± 0.30
+timeblock34_noNWV,XGBoost,5,85.25 ± 0.47,61.99 ± 0.71
