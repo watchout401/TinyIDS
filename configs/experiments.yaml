@@ -1,0 +1,30 @@
+# Settings shared by all experiments (they are hard-coded in src/*.py; listed here for reference)
+data:
+  source: CICIoT2023 (Kaggle mirror madhavmalhotra/unb-cic-iot-dataset)
+  files_sampled: 25          # np.random.default_rng(42) over the sorted CSV list
+  rows_per_file: 40000       # 1,000,000 flows in total
+  excluded_features: [IAT]   # capture-session shortcut, see paper Sec. IV-A
+split:
+  random: {train: 0.70, val: 0.15, test: 0.15, stratified: true}
+  filewise: {test_files: 4, val_files: 4}
+  capture_time: per attack type, ordered by IAT; last 15% test, previous 15% validation
+seeds: [42, 7, 2027, 11, 123]
+preprocessing:
+  transform: sign(x) * log(1 + |x|), then z-score (fitted on training data)
+  feature_selection: top-20 mutual information on 50,000 training flows
+  balancing: {undersample_cap: 60000, smote_floor: 5000, smote_k: "min(5, smallest class - 1)"}
+models:
+  mlp: {layers: [64, 32], activation: relu, dropout: 0.2, params_8class: 3688}
+  cnn1d: {conv: [16, 32, pool, 32], gap: true, dense: 32}
+  training: {optimizer: adam, lr: 0.001, batch: 512, max_epochs: 30, early_stop_patience: 4, lr_halving_patience: 2}
+  quantization: {type: full-integer INT8 post-training, calibration_samples: 500}
+  random_forest: {n_estimators: 100, max_depth: 20}
+  xgboost: {n_estimators: 200, max_depth: 8, learning_rate: 0.1, tree_method: hist}
+statistics:
+  summary: mean and sample std over 5 seeds; 95% t-interval (df = 4)
+  paired_test: two-sided paired t-test on per-seed macro-F1
+  mcnemar: continuity-corrected, per seed on the shared test set
+shap:
+  explainer: permutation, same for FP32 MLP, INT8 MLP and XGBoost
+  background: 50
+  test_samples: 3 draws x 200 per seed
